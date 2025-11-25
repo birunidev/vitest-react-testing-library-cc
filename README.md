@@ -1,73 +1,126 @@
-# React + TypeScript + Vite
+# 📘 Comment Feature — Testing Practice (Vitest + React Testing Library)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project is designed to help students learn how to write tests for a simple **Comment Feature** in React using **Vitest** and **React Testing Library**.
 
-Currently, two official plugins are available:
+Students will work through each milestone, completing the required tests one by one.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+This checklist can be used as a progress tracker for the entire learning module.
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🎯 Project Description
 
-## Expanding the ESLint configuration
+You will test a basic **Comment Feature** consisting of:
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+- A form
+- A textarea for writing comments
+- A submit button
+- A list of submitted comments displayed below the form
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+Your goal is to write a complete suite of tests that validate rendering, user interactions, and state updates.
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+---
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+# 🧪 Learning Milestones
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+Below is the full checklist of test milestones.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+Each milestone introduces a key concept in Vitest + React Testing Library.
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+Check them off as you complete them.
+
+---
+
+## 🔰 **1. Rendering and Basic Queries**
+
+### **1.1 Component renders**
+
+- Confirm the component can be rendered.
+- Check that the section title (e.g., "Comment Feature") appears.
+
+⬜ **Milestone 1.1 completed**
+
+---
+
+### **1.2 Form elements appear**
+
+- Ensure the textarea is visible.
+- Ensure the submit button is visible.
+
+⬜ **Milestone 1.2 completed**
+
+---
+
+## 📝 **2. User Input & Interaction**
+
+### **2.1 Typing updates the textarea**
+
+- Simulate typing into the textarea.
+- Assert that the textarea value changes accordingly.
+
+⬜ **Milestone 2.1 completed**
+
+---
+
+### **2.2 Submitting adds a comment**
+
+- Type a comment.
+- Click the submit button.
+- Verify the comment appears in the list.
+
+⬜ **Milestone 2.2 completed**
+
+---
+
+## 🧹 **3. Form Behavior**
+
+### **3.1 Textarea clears after submit**
+
+- After submitting, textarea should be empty.
+
+⬜ **Milestone 3.1 completed**
+
+---
+
+### **3.2 Prevent empty comments**
+
+- Ensure submitting with an empty or whitespace-only textarea does **not** add anything to the list.
+
+⬜ **Milestone 3.2 completed**
+
+---
+
+## 📚 **4. Comment List Behavior**
+
+### **4.1 Multiple comments rendered in order**
+
+- Submit several comments.
+- Ensure all appear in the list in the order submitted.
+
+⬜ **Milestone 4.1 completed**
+
+---
+
+# 🎉 Completion Summary
+
+| Milestone | Description                          | Status |
+| --------- | ------------------------------------ | ------ |
+| 1.1       | Component renders                    | ⬜     |
+| 1.2       | Form elements displayed              | ⬜     |
+| 2.1       | Typing updates textarea              | ⬜     |
+| 2.2       | Submit adds comment                  | ⬜     |
+| 3.1       | Textarea clears on submit            | ⬜     |
+| 3.2       | Empty comment prevented              | ⬜     |
+| 4.1       | Multiple comments rendered correctly | ⬜     |
+
+---
+
+# 📦 What Students Will Learn
+
+By finishing all milestones, students will:
+
+- Understand how to query elements in RTL
+- Simulate typing and clicking with `userEvent`
+- Assert DOM updates
+- Write clean and readable tests
+- Build a structured test suite for real-world components
