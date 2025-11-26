@@ -119,12 +119,11 @@ Check them off as you complete them.
 
 ### **5.1 CommentBox Component**
 
-- Test rendering of textarea and submit button.
-- Test user input updates textarea value.
-- Test form submission calls `onAddComment` with trimmed text.
-- Test textarea clears after submission.
-- Test empty/whitespace-only submissions are prevented.
-- Test form submission via Enter key.
+[x] Test rendering of textarea and submit button.
+[x] Test user input updates textarea value.
+[x] Test form submission calls `onAddComment` with trimmed text.
+[x] Test textarea clears after submission.
+[x] Test empty/whitespace-only submissions are prevented.
 
 ⬜ **Milestone 5.1 completed**
 
@@ -132,10 +131,10 @@ Check them off as you complete them.
 
 ### **5.2 CommentItem Component**
 
-- Test comment text is rendered correctly.
-- Test timestamp is formatted and displayed.
-- Test date formatting works correctly.
-- Test handling of long text and special characters.
+[x] Test comment text is rendered correctly.
+[x] Test timestamp is formatted and displayed.
+[x] Test date formatting works correctly.
+[x] Test handling of long text and special characters.
 
 ⬜ **Milestone 5.2 completed**
 
@@ -143,11 +142,12 @@ Check them off as you complete them.
 
 ### **5.3 CommentList Component**
 
-- Test empty state message when no comments.
-- Test single comment rendering.
-- Test multiple comments rendering in order.
-- Test CommentItem integration.
-- Test edge cases (empty text, large lists).
+[x] Test empty state message when no comments.
+[x] Test single comment rendering.
+[x] Test multiple comments rendering in order.
+
+[] Test CommentItem integration.
+[] Test edge cases (empty text, large lists).
 
 ⬜ **Milestone 5.3 completed**
 
